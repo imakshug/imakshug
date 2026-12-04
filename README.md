@@ -1,134 +1,34 @@
+## Hi, I'm Akshita
 
- <h1 align="center">Hello there, I'm Akshita!</h1>
- 
-![hiii](https://github.com/imakshug/imakshug/assets/89334182/a43b2cf9-ba80-4eae-b322-7baead64b1ad)
+AI engineer at **DeltaX**, Bangalore. I build LLM applications, computer vision and OCR pipelines, and the APIs and web apps around them, mostly in Python, with C# / ASP.NET Core on the backend.
 
-<h3 align="left">A passionate developer from India.<br></h3>
+[Portfolio](https://imakshug.github.io/me/) · [LinkedIn](https://linkedin.com/in/akshita-gupta-3900a4226) · [Resume](https://drive.google.com/file/d/1PohU4Qg86D0GYt94fc6wf-Tb6QN0bFmP/view?usp=drivesdk) · [Email](mailto:guptakshita210@gmail.com)
 
+### Projects
 
-- 👀 **In the process** to become a Software Engineer 👩‍💻.<br>
-   
-- 🧳 **About Me:** If you’re curious, you can check it out [here](https://u8sc1iioe.sites.cv/)—I promise it's not a mystery novel. 
+| Project | What it does | Stack |
+|---|---|---|
+| [Bank cheque extraction](https://github.com/imakshug/Automating-Bank-Cheque-Extraction-from-Scanned-PDFs) | Turns scanned cheque PDFs into structured data: OCR with image preprocessing, then parsing of account numbers, dates, amounts and payees, with batch processing and CSV / Excel / JSON export | Python, Tesseract, Streamlit |
+| [OCR and document search](https://github.com/imakshug/OCR_and_Document_Search_Web_Application) · [live demo](https://ocr-document-search-web-application.streamlit.app/) | Extracts Hindi and English text from uploaded images with a transformer OCR model and makes it keyword-searchable | Python, Hugging Face Transformers, PyTorch, Streamlit |
+| [Face recognition attendance](https://github.com/imakshug/Face-Recognition-Attendance-System) · [live demo](https://imakshug-face-recognition-attendance-s-unified-dashboard-6flq9u.streamlit.app/) | Recognises people from a live camera feed and records attendance, with a dashboard for users and analytics | Python, OpenCV, KNN, Streamlit |
+| [IMDB API](https://github.com/imakshug/IMDBApi) | REST API for movies, actors, producers and reviews with JWT auth, versioning, stored procedures and a controller → service → repository design | C#, ASP.NET Core, SQL Server, Dapper |
+| [SpaceX explorer](https://github.com/imakshug/spacex-explorer) · [live demo](https://spacex-explorer-ybvt.vercel.app/) | Browse, search and save SpaceX missions from the public SpaceX API | React, TypeScript |
 
-- 🔗 simple version [here](https://bento.me/akshita-gupta)
-- 📫 **Reach out:** Email me at guptakshita210@gmail.com
+### In progress
 
-- 📄 **Resume:** [Here it is](https://drive.google.com/file/d/1PohU4Qg86D0GYt94fc6wf-Tb6QN0bFmP/view?usp=drivesdk)
+A three-part applied AI project, built step by step with tests and evaluations:
 
-- 🏅 **I tinker with Cloud sometimes:** [Skill Boost Profile
-](https://www.cloudskillsboost.google/public_profiles/7910974c-585d-4ad5-807d-e4c89bd080bb)
+1. **RAG over the FastAPI docs**: hybrid vector + keyword search, reranking and cited answers, evaluated with Recall@5 and MRR
+2. **Multi-agent research pipeline** in LangGraph: a planner, parallel workers and an LLM judge, compared against a single model call on quality and cost
+3. **Browser agent** with Playwright that completes tasks on practice websites, with an allow-list and approval before risky actions
 
-- 🏆**Occasionally binge Microsoft Learn Badges:** [Profile](https://learn.microsoft.com/en-us/users/akkshiiitaa/)
- 
-- 💬 **Ask me about** Python 🐍, Web Dev, Gen AI, space navigation... or anything really.
+### Tech
 
- 
+- **AI / ML:** LLM APIs, RAG, LangGraph, Hugging Face Transformers, PyTorch, sentence-transformers, OpenCV, Tesseract, NumPy, pandas
+- **Backend:** Python (FastAPI, Flask, Django), C# (ASP.NET Core), SQL Server, MySQL
+- **Frontend:** React, TypeScript, Tailwind
+- **Cloud and tools:** Google Cloud, Vercel, Render, Streamlit Cloud, Git
 
+### Certifications and practice
 
- <br clear="both">
-<div align="left">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=imakshug.imakshug&"  />
-</div>
-
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/akkshiiitaa" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="akkshiiitaa" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/akshita-gupta-3900a4226" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="akshita-gupta-3900a4226" height="30" width="40" /></a>
-<a href="https://instagram.com/akkshiiitaa" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="akkshiiitaa" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/akkshiiitaa" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="akkshiiitaa" height="30" width="40" /></a>
-<a href="https://auth.geeksforgeeks.org/user/akkshiiitaa" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="akkshiiitaa" height="30" width="40" /></a>
-
-
-</p>
-
- 
-
-
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original-wordmark.svg" height="40" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40" alt="cplusplus logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" height="40" alt="django logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="40" alt="numpy logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" height="40" alt="jupyter logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="40" alt="php logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="40" alt="figma logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg" height="40" alt="canva logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" height="40" alt="fastapi logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" height="40" alt="flutter logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" height="40" alt="googlecloud logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="40" alt="pandas logo"  />
-</div>
-
-###
-
-<h3>Here are some of the badges I’ve earned through my LeetCode journey:</h3>
-<div align="left">
-<img src="https://assets.leetcode.com/static_assets/marketing/2024-200.gif" height="100" width="100"   />
-<img src="https://assets.leetcode.com/static_assets/marketing/2024-100-new.gif" height="100" width="100"    />
-<img src="https://assets.leetcode.com/static_assets/marketing/2024-50.gif" height="100" width="100"    />
-<img src="https://leetcode.com/static/images/badges/2024/gif/2024-08.gif" height="100" width="100"    />
-<img src="https://leetcode.com/static/images/badges/2024/gif/2024-07.gif" height="100" width="100"    />
-<img src="https://leetcode.com/static/images/badges/2024/gif/2024-06.gif" height="100" width="100"    />
-<img src="https://leetcode.com/static/images/badges/2024/gif/2024-05.gif" height="100" width="100"    />
-<img src="https://leetcode.com/static/images/badges/2024/gif/2024-04.gif" height="100" width="100"    />
- 
-
-
-
-
-
-
-</div><br>
-
-###
-
-
-<br clear="both">
-<h3>Github Trophies🏆:</h3>
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app?username=imakshug&theme=dracula&column=-1&row=1&margin-w=8&margin-h=8&no-bg=false&no-frame=false&order=4" height="150" alt="trophy graph"  />
-</div>
-
-
-###
-
-
-<h3 align="left">🔥   My Stats :</h3>
-
-###
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=imakshug&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph"  />
-</div>
- 
-###
-
- 
+[Google Cloud Skills Boost](https://www.cloudskillsboost.google/public_profiles/7910974c-585d-4ad5-807d-e4c89bd080bb) · [Microsoft Learn](https://learn.microsoft.com/en-us/users/akkshiiitaa/) · [LeetCode](https://www.leetcode.com/akkshiiitaa) · [GeeksforGeeks](https://auth.geeksforgeeks.org/user/akkshiiitaa)
